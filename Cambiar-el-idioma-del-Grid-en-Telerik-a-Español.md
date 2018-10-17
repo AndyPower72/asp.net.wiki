@@ -1,13 +1,14 @@
 Como cambiar el lenguaje de los filtros en Telerik usando radgrid en Visual Studio
-**# paso 1** crear o copiar la carpeta del repositorio global normalmente se encuentra donde se instalo Telerik dentro de Archivos de programa.
+
+* Paso 1: crear o copiar la carpeta del repositorio global normalmente se encuentra donde se instalo Telerik dentro de Archivos de programa.
 App_globalResources la creamos o la copiamos dentro de nuestro proyecto
 
-**# paso 2** dentro de esta copiamos los repositorios 
+* Paso 2: dentro de esta copiamos los repositorios 
 RadGrid.Main.resx 
 RadFilter.Main.resx 
 RadGrid.Main.es-AR.resx (español de Argentina).
 
-**# Paso 3 ** dentro del código fuente del formulario agregamos las siguientes lineas
+* Paso 3: dentro del código fuente del formulario agregamos las siguientes lineas
 Nombramos las librerías a utilizar
 
 using System.Globalization;
